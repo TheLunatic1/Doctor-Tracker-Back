@@ -5,9 +5,9 @@
   "type": "module",
   "main": "dist/server.js",
   "scripts": {
-    "dev": "node initiate && node initiate && node initiate && tsx watch src/server.ts",
-    "build": "node initiate && node initiate && node initiate && rimraf dist && tsc",
-    "start": "node initiate && node initiate && node initiate && node dist/server.js",
+    "dev": "tsx watch src/server.ts",
+    "build": "rimraf dist && tsc",
+    "start": "node dist/server.js",
     "lint": "eslint src/ --max-warnings 0",
     "typecheck": "tsc --noEmit",
     "test": "vitest run --passWithNoTests",
